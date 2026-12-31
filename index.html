@@ -345,7 +345,7 @@
              <section class="contact" id="contact">
                 <h2 class="heading">Request a <span>Metal Laser Cutting Quote</span></h2>
                 
-                <form action="https://formsubmit.co/isiriperera571@gmail.com" method="POST">
+                <!-- <form action="https://formsubmit.co/isiriperera571@gmail.com" method="POST">
                     <div class="input-box">
                         <input type="text" placeholder="Full Name">
                     
@@ -358,7 +358,46 @@
                     <textarea name="project details" id="" cols="30" rows="10" placeholder="Project Details (Material, Thickness, Quantity)"></textarea>
                     <p>*To help us provide an accurate quote, please include your project specifications such as material type, thickness, quantity, dimensions, and any special requirements. If available, email your drawing files (DXF, DWG, STEP, or PDF) for faster processing</p>
                     <input type="submit" placeholder="Send Message" class="btn">
+                </form> -->
+                
+                <form action="https://formsubmit.co/isiriperera571@gmail.com" method="POST">
+
+                    <div class="input-box">
+                        <input type="text" name="name"
+                            placeholder="Full Name" required>
+
+                        <input type="email" name="email"
+                            placeholder="Email Address" required>
+                    </div>
+
+                    <div class="input-box">
+                        <input type="tel" name="phone"
+                            placeholder="Mobile Number">
+
+                        <input type="text" name="company"
+                            placeholder="Company Name">
+                    </div>
+
+                    <textarea name="project_details"
+                        cols="30" rows="10"
+                        placeholder="Project Details (Material, Thickness, Quantity)"
+                        required></textarea>
+
+                    <p>
+                        *To help us provide an accurate quote, please include
+                        your project specifications such as material type,
+                        thickness, quantity, dimensions, and any special
+                        requirements. If available, email your drawing files
+                        (DXF, DWG, STEP, or PDF) for faster processing.
+                    </p>
+
+                    <input type="hidden" name="_subject"
+                        value="New Website Inquiry">
+
+                    <input type="submit" value="Send Message" class="btn">
+
                 </form>
+
              </section>
             <!-------------scroll reveallll--------------->
              <script src="https://unpkg.com/scrollreveal"></script>
